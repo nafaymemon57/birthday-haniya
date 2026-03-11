@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Haniya</title>
+<style>
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: 'Arial', sans-serif;
+  overflow-x: hidden;
+}
+
+/* COMMON BALLOON STYLES */
+.balloon {
+  position: absolute;
+  width: 60px;
+  height: 80px;
+  border-radius: 50% 50% 50% 50%;
+  opacity: 0.8;
+  animation: floatUp 15s infinite ease-in;
+}
+@keyframes floatUp {
+  0% { transform: translateY(100vh) translateX(0); }
+  50% { transform: translateY(50vh) translateX(20px); }
+  100% { transform: translateY(-100px) translateX(-10px); }
+}
+
+/* PAGE 1 */
+#page1 {
+  width: 100vw;
+  height: 100vh;
+  background: linear-gradient(to right, #ff9a9e, #fad0c4, #a1c4fd, #c2e9fb);
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+#page1 .explosion {
+  position: absolute;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: yellow;
+  box-shadow: 0 0 20px yellow;
+  animation: explode 1s infinite alternate;
+}
+@keyframes explode {
+  0% { transform: scale(0.5); opacity: 1; }
+  100% { transform: scale(2); opacity: 0; }
+}
+#noteBtn {
+  padding: 20px 40px;
+  font-size: 24px;
+  font-weight: bold;
+  background: #ff69b4;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  z-index: 10;
+  box-shadow: 0 0 20px #fff;
+  color: white;
+}
+
+/* PAGE 2 */
+#page2 {
+  display: none;
+  width: 100vw;
+  height: 100vh;
+  background: linear-gradient(to bottom, #3a3a3a, #1f1f1f);
+  position: relative;
+  padding: 50px;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+#page2 p {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 60%;
+  font-size: 20px;
+  line-height: 1.6;
+  text-align: center;
+  background: rgba(255,255,255,0.5);
+  padding: 25px;
+  border-radius: 15px;
+  z-index: 10;
+}
+
+/* FLOATING IMAGES */
+.float-img {
+  position: absolute;
+  width: 150px;   /* size bada kar diya */
+  height: 150px;
+  animation: floatImg2 40s infinite ease-in-out;  /* slow, smooth movement */
+  opacity: 0.7;
+  filter: brightness(0.7);
+  pointer-events: none;
+}
+
+.left-img { left: 5%; z-index: 5; }
+.right-img { right: 5%; z-index: 5; }
+.bg-img { top: 50%; left: 50%; transform: translate(-50%, -50%); width: 250px; height: 250px; opacity: 0.3; z-index: 1; }
+
+/* HALKA FLOAT ANIMATION WITHOUT ROTATE */
+@keyframes floatImg2 {
+  0% { transform: translateY(0px) translateX(0px); }
+  25% { transform: translateY(10px) translateX(5px); }
+  50% { transform: translateY(0px) translateX(0px); }
+  75% { transform: translateY(-10px) translateX(-5px); }
+  100% { transform: translateY(0px) translateX(0px); }
+}
+</style>
+</head>
+<body>
+
+<!-- PAGE 1 -->
+<div id="page1">
+  <button id="noteBtn">Open Note</button>
+  <!-- Balloons -->
+  <div class="balloon" style="left:10%; animation-duration:12s; background:linear-gradient(to top, #ff5f6d, #ffc371)"></div>
+  <div class="balloon" style="left:30%; animation-duration:15s; background:linear-gradient(to top, #24c6dc, #514a9d)"></div>
+  <div class="balloon" style="left:50%; animation-duration:10s; background:linear-gradient(to top, #ff9966, #ff5e62)"></div>
+  <div class="balloon" style="left:70%; animation-duration:13s; background:linear-gradient(to top, #f7971e, #ffd200)"></div>
+  <div class="balloon" style="left:90%; animation-duration:11s; background:linear-gradient(to top, #00c6ff, #0072ff)"></div>
+
+  <!-- Explosions -->
+  <div class="explosion" style="top:20%; left:25%;"></div>
+  <div class="explosion" style="top:40%; left:60%;"></div>
+  <div class="explosion" style="top:70%; left:35%;"></div>
+</div>
+
+<!-- PAGE 2 -->
+<div id="page2">
+  <p>
+    My Dearest Haniya,<br>
+    Happy Birthday to the most beautiful and special person in my life. Today is not just your birthday, it’s a day that reminds me how lucky I am to have you in my life.<br><br>
+    First of all, I pray to Allah that He fills your life with endless happiness, success, and peace. May Allah always protect you, guide you, and give you everything your heart wishes for. I pray that your life is always full of smiles, love, and beautiful moments. Ameen.<br><br>
+    Haniya, I truly want you to know how much you mean to me. Since you came into my life, everything feels brighter and more meaningful. Your smile can make my worst day better, and your voice brings peace to my heart. There is something so special about you that makes my life feel complete.<br><br>
+    You are not only beautiful, but your heart is even more beautiful. Your kindness, your sweet nature, your caring personality, and the way you understand me make you truly one of a kind. I admire you more than you probably realize. Sometimes I just sit and think about how lucky I am that someone as amazing as you is a part of my life.<br><br>
+    Being with you makes me genuinely happy. Every moment spent with you becomes a memory that I cherish. Your laughter is my favorite sound, and your happiness means so much to me. I always want to see you smiling, because your smile lights up my whole world.<br><br>
+    I pray that our bond keeps growing stronger with time, filled with love, trust, respect, and endless support for each other. I promise to always stand beside you, to support you in every step of your life, and to make you feel valued and loved.<br><br>
+    On your special day, I just want to remind you that you are incredibly special to me. You are someone I appreciate, respect, and care about deeply. I am truly grateful to have you in my life.<br><br>
+    Happy Birthday once again, my beautiful Haniya. May this year bring you closer to all your dreams and fill your life with countless reasons to smile.
+  </p>
+
+  <!-- Floating Images -->
+  <img src="pic1.jpg" class="float-img left-img" style="top:10%;">
+  <img src="pic2.jpg" class="float-img left-img" style="top:30%;">
+  <img src="pic3.jpg" class="float-img left-img" style="top:50%;">
+  <img src="pic4.jpg" class="float-img left-img" style="top:70%;">
+
+  <img src="pic5.jpg" class="float-img right-img" style="top:10%;">
+  <img src="pic6.jpg" class="float-img right-img" style="top:30%;">
+  <img src="pic7.jpg" class="float-img right-img" style="top:50%;">
+  <img src="pic8.jpg" class="float-img right-img" style="top:70%;">
+
+  <img src="pic9.jpg" class="float-img bg-img">
+
+  <!-- BALLOONS on page2 -->
+  <div class="balloon" style="left:15%; animation-duration:14s; background:linear-gradient(to top, #ff5f6d, #ffc371)"></div>
+  <div class="balloon" style="left:40%; animation-duration:16s; background:linear-gradient(to top, #24c6dc, #514a9d)"></div>
+  <div class="balloon" style="left:65%; animation-duration:12s; background:linear-gradient(to top, #ff9966, #ff5e62)"></div>
+  <div class="balloon" style="left:85%; animation-duration:18s; background:linear-gradient(to top, #f7971e, #ffd200)"></div>
+</div>
+
+<script>
+const noteBtn = document.getElementById('noteBtn');
+const page1 = document.getElementById('page1');
+const page2 = document.getElementById('page2');
+
+noteBtn.addEventListener('click', () => {
+  page1.style.display = 'none';
+  page2.style.display = 'block';
+});
+</script>
+
+</body>
+</html>
